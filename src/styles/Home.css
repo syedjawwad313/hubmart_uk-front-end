@@ -1,0 +1,246 @@
+.home-page {
+    padding-bottom: 5rem;
+}
+
+.features-section {
+    margin: 4rem 0;
+    overflow: hidden;
+    position: relative;
+    background: var(--bg-card);
+    padding: 2.5rem 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.ticker-container {
+    width: 100%;
+}
+
+.ticker-track {
+    display: flex;
+    width: max-content;
+    animation: scroll 40s linear infinite;
+}
+
+.features-grid {
+    display: flex;
+    gap: 5rem;
+    padding: 1rem 2.5rem;
+    white-space: nowrap;
+}
+
+.feature-card {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    min-width: 300px;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.ticker-track:hover {
+    animation-play-state: paused;
+}
+
+.feature-card svg {
+    color: var(--accent);
+}
+
+.feature-info h3 {
+    font-size: 1.125rem;
+    margin-bottom: 0.25rem;
+    color: var(--text-main);
+    font-weight: 700;
+}
+
+.feature-info p {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+.featured-section {
+    margin-bottom: 6rem;
+}
+
+.section-header {
+    margin-bottom: 4rem;
+    text-align: left;
+}
+
+.headline {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.accent-line {
+    width: 40px;
+    height: 4px;
+    background-color: var(--accent);
+    border-radius: 2px;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    color: var(--text-main);
+}
+
+.section-header p {
+    color: var(--text-muted);
+    font-size: 1.125rem;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2.5rem;
+}
+
+.cta-section {
+    margin-top: 4rem;
+}
+
+.cta-card {
+    padding: 5rem;
+    border-radius: 2.5rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    background: var(--bg-card);
+    color: var(--text-main);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+}
+
+.cta-content {
+    position: relative;
+    z-index: 10;
+}
+
+.cta-card h2 {
+    font-size: 3rem;
+    color: var(--text-main);
+    margin-bottom: 1rem;
+}
+
+.cta-card h2 span {
+    color: var(--accent);
+}
+
+.cta-card p {
+    font-size: 1.25rem;
+    opacity: 0.9;
+    margin-bottom: 2.5rem;
+    color: var(--text-muted);
+}
+
+.newsletter-form {
+    display: flex;
+    max-width: 500px;
+    margin: 0 auto;
+    gap: 1rem;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 1rem 1.5rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--bg-main);
+    color: var(--text-main);
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.newsletter-form input::placeholder {
+    color: var(--text-muted);
+    opacity: 0.6;
+}
+
+.newsletter-form input:focus {
+    border-color: var(--accent);
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.2);
+}
+
+.cta-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+}
+
+.loader {
+    padding: 4rem;
+    text-align: center;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 0.5; }
+    50% { opacity: 1; }
+    100% { opacity: 0.5; }
+}
+
+@media (max-width: 768px) {
+    .section-header {
+        text-align: center;
+        margin-bottom: 2.5rem;
+    }
+
+    .headline {
+        justify-content: center;
+    }
+
+    .section-header h2 {
+        font-size: 2rem;
+    }
+
+    .section-header p {
+        font-size: 1rem;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .cta-card {
+        padding: 3rem 1.5rem;
+        border-radius: 1.5rem;
+    }
+
+    .cta-card h2 {
+        font-size: 2rem;
+    }
+
+    .cta-card p {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    .newsletter-form button {
+        width: 100%;
+    }
+}
